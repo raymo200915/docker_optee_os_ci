@@ -19,7 +19,7 @@ qemu_riscv64)
 	# is available there. The raymo200915 manifest repo is only for
 	# temporary validation of the RISC-V QEMU CI flow.
 	MANIFEST_URL=https://github.com/raymo200915/optee_manifest.git
-	MANIFEST_BRANCH=rp022-m2
+	MANIFEST_BRANCH=rp022-m2-gitlab
 	MANIFEST_FILE=qemu_riscv64.xml
 	;;
 esac
